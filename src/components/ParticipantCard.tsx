@@ -57,7 +57,7 @@ export default function ParticipantCard ({
   isRevealed,
 }: ParticipantCardProps) {
 
-  const colors = participant.team ? TEAM_COLORS[participant.team] : DEFAULT_COLORS;
+  const colors = (participant.team && TEAM_COLORS[participant.team]) || DEFAULT_COLORS;
   const content = getCardContent();
   const style = getParticipantCardStyle();
 
